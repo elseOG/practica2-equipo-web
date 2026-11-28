@@ -24,3 +24,8 @@ header {
 #servicios ul {
   margin: 10px 0 0 20px;
 }
+nav a {
+  color: #A7FFEB;
+  margin-right: 15px;
+  text-decoration: none;
+}
